@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech | Painel Financeiro - Dashboard</title>
+    
+    <!-- Fonte Inter (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- CSS Personalizado Separado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <div class="min-h-screen flex flex-col md:flex-row">
+        
+        <!-- SIDEBAR (Menu Lateral - Responsivo: topo no mobile, lateral no desktop) -->
+        <aside class="bg-[#1E293B] text-white w-full md:w-64 flex-shrink-0 flex flex-col justify-between">
+            <div>
+                <!-- Logo -->
+                <div class="h-16 flex items-center justify-center md:justify-start md:px-6 border-b border-slate-700">
+                    <span class="text-xl font-bold tracking-wider text-white">FINTECH</span>
+                </div>
+
+                <!-- Navegação -->
+                <nav class="p-4 flex md:flex-col gap-2 overflow-x-auto">
+                    <!-- Item Ativo (Dashboard) -->
+                    <a href="#" class="nav-item-active flex items-center gap-3 px-4 py-3 rounded-lg bg-[#2563EB] text-white font-semibold text-sm whitespace-nowrap transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                        Dashboard
+                    </a>
+
+                    <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white font-medium text-sm whitespace-nowrap transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        Cadastrar Receita
+                    </a>
+
+                    <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white font-medium text-sm whitespace-nowrap transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                        Dívidas e Parcelas
+                    </a>
+
+                    <a href="#" class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white font-medium text-sm whitespace-nowrap transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        Filtrar Lançamentos
+                    </a>
+                </nav>
+            </div>
+
+            <!-- Rodapé da Sidebar -->
+            <div class="hidden md:block p-4 border-t border-slate-700 text-xs text-slate-400">
+                <p>FIAP - Projeto Fintech</p>
+                <p class="mt-1">RM 576123</p>
+            </div>
+        </aside>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <div class="flex-1 flex flex-col">
+            
+            <!-- HEADER SUPERIOR -->
+            <header class="bg-white h-16 border-b border-slate-200 px-4 md:px-8 flex items-center justify-between gap-4">
+                <!-- Barra de Pesquisa -->
+                <div class="relative w-full max-w-md">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </span>
+                    <input type="text" placeholder="Pesquisar..." class="w-full bg-slate-100 text-sm text-slate-700 rounded-lg pl-9 pr-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+
+                <!-- Perfil do Usuário -->
+                <div class="flex items-center gap-2 flex-shrink-0">
+                    <div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center text-slate-600 font-bold text-sm">
+                        FT
+                    </div>
+                    <span class="hidden sm:inline text-sm font-semibold text-slate-800">Fulano de Tal</span>
+                </div>
+            </header>
+
+            <!-- ÁREA DO DASHBOARD -->
+            <main class="p-4 md:p-8 max-w-7xl w-full mx-auto">
+                
+                <!-- Título Principal -->
+                <div class="mb-6">
+                    <h1 class="text-2xl font-bold text-slate-900">Painel Financeiro - Outubro / 2026</h1>
+                    <p class="text-sm text-slate-500 mt-1">Visão geral das suas movimentações e saldo consolidado</p>
+                </div>
+
+                <!-- GRID DOS 3 CARDS DE RESUMO (1 coluna no mobile, 3 colunas no desktop) -->
+                <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    
+                    <!-- Card 1: Saldo Atual -->
+                    <div class="fintech-card bg-white p-6 rounded-xl border border-slate-200">
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">SALDO ATUAL</p>
+                        <p class="text-2xl md:text-3xl font-bold text-[#10B981] mt-2">R$ 3.738,00</p>
+                    </div>
+
+                    <!-- Card 2: Total Receitas -->
+                    <div class="fintech-card bg-white p-6 rounded-xl border border-slate-200">
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">TOTAL RECEITAS (MÊS)</p>
+                        <p class="text-2xl md:text-3xl font-bold text-[#10B981] mt-2">R$ 4.509,00</p>
+                    </div>
+
+                    <!-- Card 3: Total Despesas -->
+                    <div class="fintech-card bg-white p-6 rounded-xl border border-slate-200">
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">TOTAL DESPESAS (MÊS)</p>
+                        <p class="text-2xl md:text-3xl font-bold text-[#EF4444] mt-2">R$ 771,00</p>
+                    </div>
+
+                </section>
+
+                <!-- QUADRO DA TABELA: ÚLTIMOS LANÇAMENTOS -->
+                <section class="fintech-card bg-white rounded-xl border border-slate-200 p-6">
+                    
+                    <!-- Cabeçalho do Card -->
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                        <h2 class="text-lg font-bold text-slate-900">Últimos Lançamentos</h2>
+                        <button class="bg-[#10B981] hover:bg-emerald-600 text-white text-sm font-semibold px-4 py-2.5 rounded-lg transition inline-flex items-center justify-center gap-2">
+                            <span>+</span> Novo Lançamento
+                        </button>
+                    </div>
+
+                    <!-- Tabela Responsiva (Scroll horizontal no mobile) -->
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-[#1E293B] text-white text-xs uppercase tracking-wider">
+                                    <th class="py-3 px-4 rounded-tl-md">Data</th>
+                                    <th class="py-3 px-4">Categoria</th>
+                                    <th class="py-3 px-4">Descrição</th>
+                                    <th class="py-3 px-4">Valor</th>
+                                    <th class="py-3 px-4 rounded-tr-md text-center">Ações</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200 text-sm">
+                                
+                                <!-- Linha 1 -->
+                                <tr class="hover:bg-slate-50 transition">
+                                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">05/10/2026</td>
+                                    <td class="py-3.5 px-4 font-medium text-slate-800 whitespace-nowrap">
+                                        <span class="bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md text-xs font-semibold">Salário</span>
+                                    </td>
+                                    <td class="py-3.5 px-4 text-slate-700">Pagamento Mensal</td>
+                                    <td class="py-3.5 px-4 font-bold text-[#10B981] whitespace-nowrap">R$ 3.309,00</td>
+                                    <td class="py-3.5 px-4 text-center whitespace-nowrap">
+                                        <button title="Editar" class="text-slate-400 hover:text-blue-600 mx-1">✏️</button>
+                                        <button title="Excluir" class="text-slate-400 hover:text-red-600 mx-1">🗑️</button>
+                                    </td>
+                                </tr>
+
+                                <!-- Linha 2 -->
+                                <tr class="hover:bg-slate-50 transition">
+                                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">04/10/2026</td>
+                                    <td class="py-3.5 px-4 font-medium text-slate-800 whitespace-nowrap">
+                                        <span class="bg-red-50 text-red-700 px-2.5 py-1 rounded-md text-xs font-semibold">Alimentação</span>
+                                    </td>
+                                    <td class="py-3.5 px-4 text-slate-700">Supermercado</td>
+                                    <td class="py-3.5 px-4 font-bold text-[#EF4444] whitespace-nowrap">R$ -571,00</td>
+                                    <td class="py-3.5 px-4 text-center whitespace-nowrap">
+                                        <button title="Editar" class="text-slate-400 hover:text-blue-600 mx-1">✏️</button>
+                                        <button title="Excluir" class="text-slate-400 hover:text-red-600 mx-1">🗑️</button>
+                                    </td>
+                                </tr>
+
+                                <!-- Linha 3 -->
+                                <tr class="hover:bg-slate-50 transition">
+                                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">02/10/2026</td>
+                                    <td class="py-3.5 px-4 font-medium text-slate-800 whitespace-nowrap">
+                                        <span class="bg-red-50 text-red-700 px-2.5 py-1 rounded-md text-xs font-semibold">Serv. Públicos</span>
+                                    </td>
+                                    <td class="py-3.5 px-4 text-slate-700">Conta de Luz</td>
+                                    <td class="py-3.5 px-4 font-bold text-[#EF4444] whitespace-nowrap">R$ -200,00</td>
+                                    <td class="py-3.5 px-4 text-center whitespace-nowrap">
+                                        <button title="Editar" class="text-slate-400 hover:text-blue-600 mx-1">✏️</button>
+                                        <button title="Excluir" class="text-slate-400 hover:text-red-600 mx-1">🗑️</button>
+                                    </td>
+                                </tr>
+
+                                <!-- Linha 4 -->
+                                <tr class="hover:bg-slate-50 transition">
+                                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">01/10/2026</td>
+                                    <td class="py-3.5 px-4 font-medium text-slate-800 whitespace-nowrap">
+                                        <span class="bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md text-xs font-semibold">Freelance</span>
+                                    </td>
+                                    <td class="py-3.5 px-4 text-slate-700">Projeto Figma</td>
+                                    <td class="py-3.5 px-4 font-bold text-[#10B981] whitespace-nowrap">R$ 1.200,00</td>
+                                    <td class="py-3.5 px-4 text-center whitespace-nowrap">
+                                        <button title="Editar" class="text-slate-400 hover:text-blue-600 mx-1">✏️</button>
+                                        <button title="Excluir" class="text-slate-400 hover:text-red-600 mx-1">🗑️</button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>
